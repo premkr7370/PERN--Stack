@@ -6,7 +6,7 @@ A PostgreSQL, Express, React, and Node.js (PERN) backend project using Prisma OR
 
 ## Tech STACK 
 
-- **PostgreSQL** - relational database
+- **PostgreSQL** - Relational database
 - **Express 5** - HTTP server and API framework
 - **React** - planned frontend (not present in this repository)
 - **Node.js** - JavaScript runtime
